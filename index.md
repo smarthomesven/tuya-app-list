@@ -266,6 +266,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Fratecno ([Android](https://play.google.com/store/apps/details?id=fratek102.airbon.smart)) ([iOS](https://apps.apple.com/app/id1644316817))
 * Fundi Smart Home ([Android](https://play.google.com/store/apps/details?id=com.fundi.smarthome)) ([iOS](https://apps.apple.com/app/id6754311067))
 * FUTROM ([Android](https://play.google.com/store/apps/details?id=com.futrom.com)) ([iOS](https://apps.apple.com/app/id1625694754))
+* FUXTEC Connect ([Android](https://play.google.com/store/apps/details?id=com.fuxtec.smart)) ([iOS](https://apps.apple.com/app/id6759904621))
 * G-Life Smart ([Android](https://play.google.com/store/apps/details?id=com.generallife.tr)) ([iOS](https://apps.apple.com/app/id6443701064))
 * G-Light
 * G-Light Smart ([Android](https://play.google.com/store/apps/details?id=com.smart.glight)) ([iOS](https://apps.apple.com/app/id1573519590))
