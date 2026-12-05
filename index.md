@@ -272,6 +272,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Galaxy Smart ([Android](https://play.google.com/store/apps/details?id=com.galaxylife))
 * Garden Smarter ([iOS](https://apps.apple.com/app/id1631800567))
 * Gasmate ([Android](https://play.google.com/store/apps/details?id=com.gasmate)) ([iOS](https://apps.apple.com/app/id6747654657))
+* Geeni ([Android](https://play.google.com/store/apps/details?id=com.merkuryinnovations.geeni)) ([iOS](https://apps.apple.com/app/id1177386276))
 * Geevon Life ([iOS](https://apps.apple.com/app/id6444039828))
 * GeneralAire Humidification ([Android](https://play.google.com/store/apps/details?id=generalaires.app)) ([iOS](https://apps.apple.com/app/id6739025982))
 * Geonav Home ([Android](https://play.google.com/store/apps/details?id=com.hismile.smart)) ([iOS](https://apps.apple.com/app/id1484845339))
