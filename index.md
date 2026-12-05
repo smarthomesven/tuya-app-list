@@ -443,6 +443,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Linkplus Life ([iOS](https://apps.apple.com/app/id1440964396))
 * Link Sensio ([Android](https://play.google.com/store/apps/details?id=com.linksensio.lighting)) ([iOS](https://apps.apple.com/app/id1521425169))
 * LinkSmart ([Android](https://play.google.com/store/apps/details?id=com.link.smartiot)) ([iOS](https://apps.apple.com/app/id6477522914))
+* Litheli Smart ([Android](https://play.google.com/store/apps/details?id=com.litheli.smart)) ([iOS](https://apps.apple.com/app/id1616091165))
 * littlelf smart ([Android](https://play.google.com/store/apps/details?id=com.littlelf.smarthome)) ([iOS](https://apps.apple.com/app/id1403309262))
 * Linus Smart ([Android](https://play.google.com/store/apps/details?id=com.linus.smart)) ([iOS](https://apps.apple.com/app/id1530894750))
 * LITEdge ([Android](https://play.google.com/store/apps/details?id=com.torchstarlitedge.smart)) ([iOS](https://apps.apple.com/app/id1232129468))
