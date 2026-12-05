@@ -21,6 +21,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Afloia Home ([Android](https://play.google.com/store/apps/details?id=com.apk.afloiahome)) ([iOS](https://apps.apple.com/app/id1565104947))
 * AGL Home ([Android](https://play.google.com/store/apps/details?id=com.agl.home)) ([iOS](https://apps.apple.com/app/id1490099525))
 * AGSHOME ([Android](https://play.google.com/store/apps/details?id=com.ags.home)) ([iOS](https://apps.apple.com/app/id1601916513))
+* A Home Life ([Android](https://play.google.com/store/apps/details?id=com.tpv.tech.smartspace.aocpluslife)) ([iOS](https://apps.apple.com/app/id6739727615))
 * AI-Bot ([Android](https://play.google.com/store/apps/details?id=com.xbot.smart)) ([iOS](https://apps.apple.com/app/id1600468827))
 * Aice Easy ([Android](https://play.google.com/store/apps/details?id=com.degfh.my)) ([iOS](https://apps.apple.com/app/id6444029661))
 * Airbot/Airbot Home ([Android](https://play.google.com/store/apps/details?id=com.NEWRISENTRADING.Airbot)) ([iOS](https://apps.apple.com/app/id1569533822))
