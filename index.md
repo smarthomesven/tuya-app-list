@@ -225,6 +225,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * EpcomSmart Home ([Android](https://play.google.com/store/apps/details?id=com.epcom.com)) ([iOS](https://apps.apple.com/app/id6738323477))
 * E-Room Smart ([iOS](https://apps.apple.com/app/id1502007585))
 * essentials Smart Home ([Android](https://play.google.com/store/apps/details?id=com.wesmartify.app)) ([iOS](https://apps.apple.com/app/id1475241319))
+* Estévez Smart ([Android](https://play.google.com/store/apps/details?id=com.estevez.smart)) ([iOS](https://apps.apple.com/app/id1474397736))
 * ETA Smart ([Android](https://play.google.com/store/apps/details?id=com.ETArobots.smart)) ([iOS](https://apps.apple.com/app/id1525697448))
 * etife ([Android](https://play.google.com/store/apps/details?id=com.etife.android)) ([iOS](https://apps.apple.com/app/id1589381555))
 * ETNA connect ([Android](https://play.google.com/store/apps/details?id=etna.kitchen.appliances)) ([iOS](https://apps.apple.com/app/id1619093374))
