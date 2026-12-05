@@ -25,6 +25,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * AI-Bot ([Android](https://play.google.com/store/apps/details?id=com.xbot.smart)) ([iOS](https://apps.apple.com/app/id1600468827))
 * Aice Easy ([Android](https://play.google.com/store/apps/details?id=com.degfh.my)) ([iOS](https://apps.apple.com/app/id6444029661))
 * Airbot/Airbot Home ([Android](https://play.google.com/store/apps/details?id=com.NEWRISENTRADING.Airbot)) ([iOS](https://apps.apple.com/app/id1569533822))
+* AirHome Pro - Future Living (formerly Zeswin - Smart Living) ([Android](https://play.google.com/store/apps/details?id=com.zeswin.smart)) ([iOS](https://apps.apple.com/app/id6751108513))
 * Airspool ([Android](https://play.google.com/store/apps/details?id=com.airspool.comfort)) ([iOS](https://apps.apple.com/app/id1621315316))
 * AIRROBO ([Android](https://play.google.com/store/apps/details?id=com.airrobo.iot)) ([iOS](https://apps.apple.com/app/id1614185542))
 * AIR.ai ([Android](https://play.google.com/store/apps/details?id=iMatic.Ozone)) ([iOS](https://apps.apple.com/app/id1563851952))
@@ -833,7 +834,6 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * ZEB Home ([Android](https://play.google.com/store/apps/details?id=com.zebhome.smart)) ([iOS](https://apps.apple.com/app/id1504439573))
 * Zeego Smart ([Android](https://play.google.com/store/apps/details?id=com.zeego.zhiyi)) ([iOS](https://apps.apple.com/app/id1641056100))
 * ZEMISMART ([Android](https://play.google.com/store/apps/details?id=com.smarthome.life.zemismart)) ([iOS](https://apps.apple.com/app/id6670541613))
-* AirHome Pro - Future Living (formerly Zeswin - Smart Living) ([Android](https://play.google.com/store/apps/details?id=com.zeswin.smart)) ([iOS](https://apps.apple.com/app/id6751108513))
 * Zizoika Smart
 * ZSmart ([Android](https://play.google.com/store/apps/details?id=com.zkteco.zsmart)) ([iOS](https://apps.apple.com/app/id1484043889))
 * zhuiguangmotor/追光电摩 ([iOS](https://apps.apple.com/app/id6742768967))
