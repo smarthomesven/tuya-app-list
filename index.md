@@ -690,6 +690,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * SmartHome4U ([Android](https://play.google.com/store/apps/details?id=smarthome4u.smart)) ([iOS](https://apps.apple.com/app/id1586973163))
 * Smart Home A1 ([Android](https://play.google.com/store/apps/details?id=com.vipmobile.smart)) ([iOS](https://apps.apple.com/app/id1506874373))
 * Smart home life ([Android](https://play.google.com/store/apps/details?id=znkit.miffy.saas.siwei)) ([iOS](https://apps.apple.com/app/id6446197647))
+* Smart Homes ([iOS](https://apps.apple.com/app/id6505045113))
 * Smart HT ([iOS](https://apps.apple.com/app/id1515898973))
 * SmartKnight ([Android](https://play.google.com/store/apps/details?id=com.knightsbridge.smart)) ([iOS](https://apps.apple.com/app/id1491003882))
 * Smart Laffey ([iOS](https://apps.apple.com/app/id6748891951))
