@@ -449,6 +449,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * LEAP CARE
 * LEAPTECH ([Android](https://play.google.com/store/apps/details?id=com.leap.quantum.smart)) ([iOS](https://apps.apple.com/app/id1637407106))
 * Lefant ([Android](https://play.google.com/store/apps/details?id=com.yunshi.robotlife)) ([iOS](https://apps.apple.com/app/id1573681590))
+* Lefast Home ([iOS](https://apps.apple.com/app/id1574439616))
 * Lemon23 ([Android](https://play.google.com/store/apps/details?id=com.xigao.technology)) ([iOS](https://apps.apple.com/app/id6503042998))
 * Lepro LampUX ([Android](https://play.google.com/store/apps/details?id=com.lampux.ledbrighter)) ([iOS](https://apps.apple.com/app/id1450361878))
 * Letsmart ([Android](https://play.google.com/store/apps/details?id=com.fogatti.android.letsmart)) ([iOS](https://apps.apple.com/app/id6743710664))
