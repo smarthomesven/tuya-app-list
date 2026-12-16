@@ -527,6 +527,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * MOONRAYS ([Android](https://play.google.com/store/apps/details?id=com.moonrays.moonrays)) ([iOS](https://apps.apple.com/app/id1630878477))
 * Moov Pool ([Android](https://play.google.com/store/apps/details?id=com.moovpool)) ([iOS](https://apps.apple.com/app/id6739248750))
 * Morphy Connect ([Android](https://play.google.com/store/apps/details?id=com.morphyrichards.smart.com)) ([iOS](https://apps.apple.com/app/id6466821059))
+* Morphy Richards ([Android](https://play.google.com/store/apps/details?id=com.morphyrichards.android)) ([iOS](https://apps.apple.com/app/id6810128465))
 * Motag ([Android](https://play.google.com/store/apps/details?id=com.fesco.motag)) ([iOS](https://apps.apple.com/app/id1640093160))
 * motor-app ([iOS](https://apps.apple.com/app/id1620500203))
 * MP SmartEnergy ([Android](https://play.google.com/store/apps/details?id=ross.home.smart)) ([iOS](https://apps.apple.com/app/id6670250369))
