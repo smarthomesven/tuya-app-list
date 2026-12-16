@@ -373,6 +373,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Hugolog Connect ([Android](https://play.google.com/store/apps/details?id=com.hugolog.smart)) ([iOS](https://apps.apple.com/app/id1492287520))
 * Huilian Smart ([Android](https://play.google.com/store/apps/details?id=com.punp.palmtophuilian)) ([iOS](https://apps.apple.com/nl/app/huilian-smart/id1555220714)
 * HVS Smart ([Android](https://play.google.com/store/apps/details?id=com.hvsapp.smartiot)) ([iOS](https://apps.apple.com/app/id1571933589))
+* HYPNOTEK ([Android](https://play.google.com/store/apps/details?id=com.hypnotek.hypnotek)) ([iOS](https://apps.apple.com/app/id1533759974))
 * Hyundai Home ([Android](https://play.google.com/store/apps/details?id=com.tic.hyundaihome)) ([iOS](https://apps.apple.com/app/id1522922176))
 * i2GO HOME ([Android](https://play.google.com/store/apps/details?id=com.samauma.brands)) ([iOS](https://apps.apple.com/app/id1497529786))
 * iAppliances ([Android](https://play.google.com/store/apps/details?id=shh.iot.iappliances)) ([iOS](https://apps.apple.com/app/id1542193179))
