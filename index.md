@@ -51,6 +51,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Amorom ([Android](https://play.google.com/store/apps/details?id=com.amorom.app)) ([iOS](https://apps.apple.com/app/id1668970506))
 * Antik SmartHome ([Android](https://play.google.com/store/apps/details?id=sk.antik.home)) ([iOS](https://apps.apple.com/app/id1584113138))
 * ANTELA ([Android](https://play.google.com/store/apps/details?id=com.antela.smart)) ([iOS](https://apps.apple.com/app/id1662529736))
+* APEXTIME ([Android](https://play.google.com/store/apps/details?id=apextime.apk)) ([iOS](https://apps.apple.com/app/id1627195356))
 * AQiA ([Android](https://play.google.com/store/apps/details?id=come.aqia.smart)) ([iOS](https://apps.apple.com/app/id6447931412))
 * Aqualin ([iOS](https://apps.apple.com/app/id6445850173))
 * Aquatic Vita ([iOS](https://apps.apple.com/app/aquatic-vita/id1596680188))
