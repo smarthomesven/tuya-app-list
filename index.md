@@ -74,6 +74,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * AX Home ([Android](https://play.google.com/store/apps/details?id=de.axdia.axhome)) ([iOS](https://apps.apple.com/app/id6499128017))
 * Axiom Smart ([Android](https://play.google.com/store/apps/details?id=ge.axiom.smart_25)) ([iOS](https://apps.apple.com/app/id6752942859))
 * AyVolt ([Android](https://play.google.com/store/apps/details?id=com.mee.ayshu)) ([iOS](https://apps.apple.com/app/id1571595210))
+* AZURA AUS ([Android](https://play.google.com/store/apps/details?id=com.azura.smarthomes)) ([iOS](https://apps.apple.com/app/id1475619292))
 * AZzardoSmart ([Android](https://play.google.com/store/apps/details?id=com.azzardo.www)) ([iOS](https://apps.apple.com/app/id1449817855))
 * Bagotte ([Android](https://play.google.com/store/apps/details?id=com.bghome.smart)) ([iOS](https://apps.apple.com/app/id1473767051))
 * Bajaj Smart ([Android](https://play.google.com/store/apps/details?id=com.bajaj.iot.www)) ([iOS](https://apps.apple.com/app/id1532704778))
