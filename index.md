@@ -207,6 +207,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * EKF Connect 2023 ([Android](https://play.google.com/store/apps/details?id=com.ekfgroup.homeconnect)) ([iOS](https://apps.apple.com/app/id1521430142))
 * EKO Home ([Android](https://play.google.com/store/apps/details?id=com.eko.au)) ([iOS](https://apps.apple.com/app/id1567353360))
 * ELEGRP HOME ([Android](https://play.google.com/store/apps/details?id=com.elegrp.home)) ([iOS](https://apps.apple.com/app/id1639847254))
+* Elenza ([Android](https://play.google.com/store/apps/details?id=con.elenza2)) ([iOS](https://apps.apple.com/app/id6804985940))
 * Elettromec Connect ([Android](https://play.google.com/store/apps/details?id=com.elettromec.connects)) ([iOS](https://apps.apple.com/app/id6450545855))
 * ELG Connect ([Android](https://play.google.com/store/apps/details?id=connect.elg)) ([iOS](https://apps.apple.com/app/id1633008454))
 * Elgin Smart ([Android](https://play.google.com/store/apps/details?id=com.elgin.smart)) ([iOS](https://apps.apple.com/app/id1485365674))
