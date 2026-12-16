@@ -717,6 +717,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Smart Life Pro ([Android](https://play.google.com/store/apps/details?id=com.zhi.neng2)) ([iOS](https://apps.apple.com/app/id1643717705))
 * Smart Living Pro ([Android](https://play.google.com/store/apps/details?id=com.lanbon.sm.pro)) ([iOS](https://apps.apple.com/app/id6670531398))
 * Smart Mamibot ([Android](https://play.google.com/store/apps/details?id=com.mamibotsmart.smart)) ([iOS](https://apps.apple.com/app/id1437475093))
+* Smartpoint Connect ([Android](https://play.google.com/store/apps/details?id=com.brookstone.smart)) ([iOS](https://apps.apple.com/app/id1456388657))
 * Smart RM ([Android](https://play.google.com/store/apps/details?id=com.heating.smart)) ([iOS](https://apps.apple.com/app/id1437258955))
 * Smart Selects ([Android](https://play.google.com/store/apps/details?id=com.smartselect.and)) ([iOS](https://apps.apple.com/app/id1571892841))
 * Smart Sensor Automation ([Android](https://play.google.com/store/apps/details?id=com.clpsec.ssa)) ([iOS](https://apps.apple.com/app/id1492030903))
