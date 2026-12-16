@@ -169,6 +169,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Dals Connect ([Android](https://play.google.com/store/apps/details?id=com.dalsconnect.smart)) ([iOS](https://apps.apple.com/app/id1487825518))
 * Danby Smart Home ([iOS](https://apps.apple.com/app/id1491507188))
 * Dauer Manufacturing ([Android](https://play.google.com/store/apps/details?id=com.dauermanufacturing.smartiot)) ([iOS](https://apps.apple.com/app/id6499562075))
+* DCL Smart ([iOS](https://apps.apple.com/app/id6737226756))
 * De Dietrich Smart AC ([Android](https://play.google.com/store/apps/details?id=com.bdrthermea.ac.dedietrich)) ([iOS](https://apps.apple.com/app/id6736655881))
 * Della+ ([Android](https://play.google.com/store/apps/details?id=com.dellahome.android)) ([iOS](https://apps.apple.com/app/id1590950655))
 * DELTACO SMART HOME ([Android](https://play.google.com/store/apps/details?id=com.deltaco.smarthome)) ([iOS](https://apps.apple.com/app/id1483006309))
