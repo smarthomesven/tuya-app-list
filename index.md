@@ -793,6 +793,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * UNIEL Smart ([Android](https://play.google.com/store/apps/details?id=com.uniel.iot.smart)) ([iOS](https://apps.apple.com/app/id6474233255))
 * Vacmaster ([Android](https://play.google.com/store/apps/details?id=com.cleva.vacmaster)) ([iOS](https://apps.apple.com/app/id1463926213))
 * VANSEA HOME ([Android](https://play.google.com/store/apps/details?id=com.vanseahome.sweeper)) ([iOS](https://apps.apple.com/app/id6502888765))
+* Vantuz Control ([Android](https://play.google.com/store/apps/details?id=com.karaca.karaca)) ([iOS](https://apps.apple.com/app/id1639263823))
 * Vectral Smart ([Android](https://play.google.com/store/apps/details?id=com.vectral.smarts)) ([iOS](https://apps.apple.com/app/id1619224033))
 * Veezoompro ([Android](https://play.google.com/store/apps/details?id=veezoom.pro)) ([iOS](https://apps.apple.com/app/id1591195674))
 * Verde Smart ([Android](https://play.google.com/store/apps/details?id=com.verde.smarthome)) ([iOS](https://apps.apple.com/app/id1643093109))
