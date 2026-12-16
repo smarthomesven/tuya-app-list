@@ -702,6 +702,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * SmartKnight ([Android](https://play.google.com/store/apps/details?id=com.knightsbridge.smart)) ([iOS](https://apps.apple.com/app/id1491003882))
 * Smart Laffey ([iOS](https://apps.apple.com/app/id6748891951))
 * Smart Life ([Android](https://play.google.com/store/apps/details?id=com.tuya.smartlife)) ([iOS](https://apps.apple.com/app/id1115101477))
+* SmartLife1stShine ([iOS](https://apps.apple.com/app/id6503343630))
 * Smart Life Britania ([Android](https://play.google.com/store/apps/details?id=smart.britania.com)) ([iOS](https://apps.apple.com/app/id1539328554))
 * Smart Life Philco ([Android](https://play.google.com/store/apps/details?id=com.Philco.Arcon)) ([iOS](https://apps.apple.com/app/id1530131545))
 * Smart Life Pro ([Android](https://play.google.com/store/apps/details?id=com.zhi.neng2)) ([iOS](https://apps.apple.com/app/id1643717705))
