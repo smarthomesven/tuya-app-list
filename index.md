@@ -798,6 +798,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Vectral Smart ([Android](https://play.google.com/store/apps/details?id=com.vectral.smarts)) ([iOS](https://apps.apple.com/app/id1619224033))
 * Veezoompro ([Android](https://play.google.com/store/apps/details?id=veezoom.pro)) ([iOS](https://apps.apple.com/app/id1591195674))
 * Verde Smart ([Android](https://play.google.com/store/apps/details?id=com.verde.smarthome)) ([iOS](https://apps.apple.com/app/id1643093109))
+* Vestel Akıllı Kontrol ([Android](https://play.google.com/store/apps/details?id=com.vestel.akillikontrol)) ([iOS](https://apps.apple.com/app/id1585605272))
 * VEWsmart ([Android](https://play.google.com/store/apps/details?id=com.vew.smart)) ([iOS](https://apps.apple.com/app/id1492395821))
 * Vinci/Vinci Automation ([Android](https://play.google.com/store/apps/details?id=com.vinci.automacao)) ([iOS](https://apps.apple.com/app/id1497097040))
 * VINO Smart ([Android](https://play.google.com/store/apps/details?id=com.vinoaircon.aone))
