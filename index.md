@@ -24,6 +24,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * A Home Life ([Android](https://play.google.com/store/apps/details?id=com.tpv.tech.smartspace.aocpluslife)) ([iOS](https://apps.apple.com/app/id6739727615))
 * AI-Bot ([Android](https://play.google.com/store/apps/details?id=com.xbot.smart)) ([iOS](https://apps.apple.com/app/id1600468827))
 * Aice Easy ([Android](https://play.google.com/store/apps/details?id=com.degfh.my)) ([iOS](https://apps.apple.com/app/id6444029661))
+* AiHub Smart ([iOS](https://apps.apple.com/app/id1538405013))
 * Airbot/Airbot Home ([Android](https://play.google.com/store/apps/details?id=com.NEWRISENTRADING.Airbot)) ([iOS](https://apps.apple.com/app/id1569533822))
 * AirHome Pro - Future Living (formerly Zeswin - Smart Living) ([Android](https://play.google.com/store/apps/details?id=com.zeswin.smart)) ([iOS](https://apps.apple.com/app/id6751108513))
 * Airspool ([Android](https://play.google.com/store/apps/details?id=com.airspool.comfort)) ([iOS](https://apps.apple.com/app/id1621315316))
