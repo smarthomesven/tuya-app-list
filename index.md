@@ -738,6 +738,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * SULION IoT ([Android](https://play.google.com/store/apps/details?id=com.es.sulion.smart)) ([iOS](https://apps.apple.com/app/id1465073669))
 * Sunco Smart Lighting ([Android](https://play.google.com/store/apps/details?id=com.sunco.smart.lighting)) ([iOS](https://apps.apple.com/app/id1634261976))
 * Sundirect Smart ([Android](https://play.google.com/store/apps/details?id=com.sundirect.smart)) ([iOS](https://apps.apple.com/app/id1398707078))
+* SUNNY HERO ([Android](https://play.google.com/store/apps/details?id=com.sunny.sunny1)) ([iOS](https://apps.apple.com/app/id1576713289))
 * Sunshine Lumi ([Android](https://play.google.com/store/apps/details?id=sunshine.android.rev20200430)) ([iOS](https://apps.apple.com/app/id1527031494))
 * Suntek Living ([Android](https://play.google.com/store/apps/details?id=com.suntek.smartlife)) ([iOS](https://apps.apple.com/app/id1638685648))
 * Syllent ([Android](https://play.google.com/store/apps/details?id=com.syllent)) ([iOS](https://apps.apple.com/app/id6532615467))
