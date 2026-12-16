@@ -574,6 +574,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Orange Smart Home
 * Orange Smart Life Jo ([Android](https://play.google.com/store/apps/details?id=com.orangeJo.Smart)) ([iOS](https://apps.apple.com/app/id1532105682))
 * Orient Smart ([Android](https://play.google.com/store/apps/details?id=com.orientelectric.smart)) ([iOS](https://apps.apple.com/app/id1444416754))
+* OUBER+ ([Android](https://play.google.com/store/apps/details?id=com.tlyzn.smart)) ([iOS](https://apps.apple.com/app/id1556877248))
 * OzoLife ([Android](https://play.google.com/store/apps/details?id=com.ozonesecutech.ozolife)) ([iOS](https://apps.apple.com/app/id1566286758))
 * Ozom Smart Home ([Android](https://play.google.com/store/apps/details?id=com.sodimac.ozomv2)) ([iOS](https://apps.apple.com/app/id6743799185?l=nl))
 * PALOMA Smart ([Android](https://play.google.com/store/apps/details?id=paloma.smart)) ([iOS](https://apps.apple.com/app/id1626039939))
