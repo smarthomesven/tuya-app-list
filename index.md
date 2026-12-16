@@ -551,6 +551,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Nous Smart ([Android](https://play.google.com/store/apps/details?id=com.nous.smart)) ([iOS](https://apps.apple.com/app/id1455207708))
 * NovaDigital ([Android](https://play.google.com/store/apps/details?id=nova.digital.smart)) ([iOS](https://apps.apple.com/app/id1536590570))
 * novita SMART ([Android](https://play.google.com/store/apps/details?id=com.novita.sg)) ([iOS](https://apps.apple.com/app/id1602232319))
+* Nuur Hogar ([Android](https://play.google.com/store/apps/details?id=com.nuur.android)) ([iOS](https://apps.apple.com/app/id6504946201))
 * NuWave Connect ([Android](https://play.google.com/store/apps/details?id=com.nuwave.samrt)) ([iOS](https://apps.apple.com/app/id1442691191))
 * NVC Home ([iOS](https://apps.apple.com/app/id1562666309))
 * Oittm Smart
