@@ -579,6 +579,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Onetouch IoT ([Android](https://play.google.com/store/apps/details?id=com.onetouch.comsec)) ([iOS](https://apps.apple.com/app/id1579150379))
 * Onforu Home ([Android](https://play.google.com/store/apps/details?id=www.youliang)) ([iOS](https://apps.apple.com/app/id1604566338))
 * Onix ([Android](https://play.google.com/store/apps/details?id=com.onix.electronics)) ([iOS](https://apps.apple.com/app/id1570794996))
+* Onsmart ([Android](https://play.google.com/store/apps/details?id=com.leap.quantum.smart)) ([iOS](https://apps.apple.com/app/id1637407106))
 * Onzzi ([Android](https://play.google.com/store/apps/details?id=com.onzzi.smart)) ([iOS](https://apps.apple.com/app/id6751501687))
 * Oplayer Smart Home ([Android](https://play.google.com/store/apps/details?id=com.synergy.oplayer)) ([iOS](https://apps.apple.com/app/id1591148722))
 * Orange Smart Home
