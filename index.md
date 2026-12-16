@@ -60,6 +60,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Arpha ([Android](https://play.google.com/store/apps/details?id=com.arpha.arpha)) ([iOS](https://apps.apple.com/app/id1468455803))
 * Array by Hampton ([Android](https://play.google.com/store/apps/details?id=com.hamptonproducts.array2)) ([iOS](https://apps.apple.com/app/id1509511674))
 * Artika ([Android](https://play.google.com/store/apps/details?id=com.artika.smart)) ([iOS](https://apps.apple.com/app/id1466830190))
+* Arzum SmartLife ([Android](https://play.google.com/store/apps/details?id=com.smartiot.arzum)) ([iOS](https://apps.apple.com/app/id1613517033))
 * ASD NLS ([Android](https://play.google.com/store/apps/details?id=asd.com_01)) ([iOS](https://apps.apple.com/app/id6451417571))
 * ASD SMART ([Android](https://play.google.com/store/apps/details?id=com.asd1.smart)) ([iOS](https://apps.apple.com/app/id1625023028))
 * Atlo Alarm ([Android](https://play.google.com/store/apps/details?id=com.atlo.alarms)) ([iOS](https://apps.apple.com/app/id1605105381))
