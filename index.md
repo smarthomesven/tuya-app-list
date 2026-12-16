@@ -610,6 +610,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * PowerConnect ([iOS](https://apps.apple.com/app/id6475163958))
 * POWERNITY ([Android](https://play.google.com/store/apps/details?id=com.powernity)) ([iOS](https://apps.apple.com/app/id6479609217))
 * PowerStation Manager/Power Station Manager ([Android](https://play.google.com/store/apps/details?id=dj.dps.app)) ([iOS](https://apps.apple.com/app/id6478524243))
+* Power world ([Android](https://play.google.com/store/apps/details?id=com.zhike.powerworld)) ([iOS](https://apps.apple.com/app/id6657960539))
 * PPsmart ([Android](https://play.google.com/store/apps/details?id=com.ppsmart)) ([iOS](https://apps.apple.com/app/id6474231116))
 * Premier Smart ([Android](https://play.google.com/store/apps/details?id=com.premier.smart)) ([iOS](https://apps.apple.com/app/id1470040042))
 * Primebras Home ([Android](https://play.google.com/store/apps/details?id=com.primebras.smart)) ([iOS](https://apps.apple.com/app/id1581811190))
