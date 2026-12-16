@@ -743,6 +743,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Status Smart ([Android](https://play.google.com/store/apps/details?id=com.statusinternational.smart)) ([iOS](https://apps.apple.com/app/id1473472739))
 * STECK Ambiente Conectado ([Android](https://play.google.com/store/apps/details?id=com.steck.smart)) ([iOS](https://apps.apple.com/app/id1502285769))
 * Steigen Home ([Android](https://play.google.com/store/apps/details?id=com.steigenhome.www)) ([iOS](https://apps.apple.com/app/id1522256783))
+* Steinbach Control ([Android](https://play.google.com/store/apps/details?id=com.zhike.steinbach)) ([iOS](https://apps.apple.com/app/id6475620557))
 * StepInn ([Android](https://play.google.com/store/apps/details?id=com.stephouse.com)) ([iOS](https://apps.apple.com/app/id6743758393))
 * Steren Home ([Android](https://play.google.com/store/apps/details?id=com.steren.home)) ([iOS](https://apps.apple.com/app/id1455275889))
 * Stirling ([Android](https://play.google.com/store/apps/details?id=com.stirling.smart)) ([iOS](https://apps.apple.com/app/id1521978982))
