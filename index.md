@@ -395,6 +395,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Izy Smart ([Android](https://play.google.com/store/apps/details?id=br.com.intelbras.smart)) ([iOS](https://apps.apple.com/app/id1482385419))
 * Jadrimex ([Android](https://play.google.com/store/apps/details?id=com.jadrimex)) ([iOS](https://apps.apple.com/app/id6738417576))
 * jafanda ([Android](https://play.google.com/store/apps/details?id=com.jafanda.airpurifier)) ([iOS](https://apps.apple.com/app/id6446755804))
+* JAJAYA AI Guardian ([Android](https://play.google.com/store/apps/details?id=jajaya.aihome)) ([iOS](https://apps.apple.com/app/id6762441828))
 * JASA ([Android](https://play.google.com/store/apps/details?id=smart.jasa.com)) ([iOS](https://apps.apple.com/app/id1487772394))
 * JascoPro Series ([Android](https://play.google.com/store/apps/details?id=com.jascopro.smart)) ([iOS](https://apps.apple.com/app/id1602400684))
 * JBC Smart ([Android](https://play.google.com/store/apps/details?id=com.jbc.smart)) ([iOS](https://apps.apple.com/app/id1660936546))
