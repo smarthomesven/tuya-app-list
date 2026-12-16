@@ -375,6 +375,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * i2GO HOME ([Android](https://play.google.com/store/apps/details?id=com.samauma.brands)) ([iOS](https://apps.apple.com/app/id1497529786))
 * iAppliances ([Android](https://play.google.com/store/apps/details?id=shh.iot.iappliances)) ([iOS](https://apps.apple.com/app/id1542193179))
 * iBoto Smart ([Android](https://play.google.com/store/apps/details?id=com.iboto.smart)) ([iOS](https://apps.apple.com/app/id1524595220))
+* iDim ([Android](https://play.google.com/store/apps/details?id=com.odtsz.iot)) ([iOS](https://apps.apple.com/app/id6738907345))
 * iDispenser ([Android](https://play.google.com/store/apps/details?id=com.dispenser)) ([iOS](https://apps.apple.com/app/id1631098328))
 * iFEEL Safe+Smart ([Android](https://play.google.com/store/apps/details?id=com.ifeelsystems.safesmart)) ([iOS](https://apps.apple.com/app/id1583545003))
 * iHITEK ([Android](https://play.google.com/store/apps/details?id=com.hitekhome.smart)) ([iOS](https://apps.apple.com/app/id1478076240))
