@@ -54,6 +54,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * AQiA ([Android](https://play.google.com/store/apps/details?id=come.aqia.smart)) ([iOS](https://apps.apple.com/app/id6447931412))
 * Aqualin ([iOS](https://apps.apple.com/app/id6445850173))
 * Aquatic Vita ([iOS](https://apps.apple.com/app/aquatic-vita/id1596680188))
+* Araib Smart ([iOS](https://apps.apple.com/app/id6757651923))
 * Archos Hello Connect
 * Arf Pets ([Android](https://play.google.com/store/apps/details?id=com.caglobal.arfpets)) ([iOS](https://apps.apple.com/app/id1524822064))
 * Arnica Smart ([Android](https://play.google.com/store/apps/details?id=tr.com.arnica.arnicasmart)) ([iOS](https://apps.apple.com/app/id6472778857))
