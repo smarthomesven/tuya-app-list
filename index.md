@@ -162,6 +162,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Cooper&Hunter Smart ([Android](https://play.google.com/store/apps/details?id=com.tlyzn.smarthome)) ([iOS](https://apps.apple.com/app/id1541968951))
 * Cootli ([iOS](https://apps.apple.com/app/id6695740719))
 * Coredy Robot ([Android](https://play.google.com/store/apps/details?id=com.coredy.robot)) ([iOS](https://apps.apple.com/app/id1459717220))
+* COZEWARE ([Android](https://play.google.com/store/apps/details?id=com.edrosie.cozeair)) ([iOS](https://apps.apple.com/app/id6757412843))
 * Cree Lighting ([Android](https://play.google.com/store/apps/details?id=com.creelightingtest.smart)) ([iOS](https://apps.apple.com/app/id1511968459))
 * Croma Sync ([Android](https://play.google.com/store/apps/details?id=com.croma.sync)) ([iOS](https://apps.apple.com/app/id6474095090))
 * CTV Home ([Android](https://play.google.com/store/apps/details?id=com.ctv.home)) ([iOS](https://apps.apple.com/app/id1518976282))
