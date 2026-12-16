@@ -258,6 +258,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * FAMMIXHOME/FAMMIX智慧管家 ([Android](https://play.google.com/store/apps/details?id=com.vichys.tw)) ([iOS](https://apps.apple.com/app/id1562621845))
 * Fancyleds ([Android](https://play.google.com/store/apps/details?id=com.fancyleds.app)) ([iOS](https://apps.apple.com/app/id1626707976))
 * Fansio ([Android](https://play.google.com/store/apps/details?id=com.fansio.smart)) ([iOS](https://apps.apple.com/app/id1524898814))
+* FEEL's ([iOS](https://apps.apple.com/app/id1508108873))
 * Feit Electric ([Android](https://play.google.com/store/apps/details?id=com.feit.smart)) ([iOS](https://apps.apple.com/app/id1333066476))
 * Feifanjia Smart
 * Fetaya Smart ([Android](https://play.google.com/store/apps/details?id=com.futaya.smartlife2.android)) ([iOS](https://apps.apple.com/app/id1521830457))
