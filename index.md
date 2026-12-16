@@ -159,6 +159,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Cree Lighting ([Android](https://play.google.com/store/apps/details?id=com.creelightingtest.smart)) ([iOS](https://apps.apple.com/app/id1511968459))
 * Croma Sync ([Android](https://play.google.com/store/apps/details?id=com.croma.sync)) ([iOS](https://apps.apple.com/app/id6474095090))
 * CTV Home ([Android](https://play.google.com/store/apps/details?id=com.ctv.home)) ([iOS](https://apps.apple.com/app/id1518976282))
+* Culligan Link ([Android](https://play.google.com/store/apps/details?id=com.culliganchina.smart)) ([iOS](https://apps.apple.com/app/id6449174033))
 * Dals Connect ([Android](https://play.google.com/store/apps/details?id=com.dalsconnect.smart)) ([iOS](https://apps.apple.com/app/id1487825518))
 * Danby Smart Home ([iOS](https://apps.apple.com/app/id1491507188))
 * Dauer Manufacturing ([Android](https://play.google.com/store/apps/details?id=com.dauermanufacturing.smartiot)) ([iOS](https://apps.apple.com/app/id6499562075))
