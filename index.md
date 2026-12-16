@@ -836,6 +836,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * WATASHI IoT ([Android](https://play.google.com/store/apps/details?id=com.watashiiot.smart)) ([iOS](https://apps.apple.com/app/id1450923606))
 * Wat Home Master ([Android](https://play.google.com/store/apps/details?id=com.watmobilite.wathomeadv)) ([iOS](https://apps.apple.com/app/id6760991569))
 * Wattwheels ([Android](https://play.google.com/store/apps/details?id=wattwheels.com)) ([iOS](https://apps.apple.com/app/id6476404161))
+* Weau ([Android](https://play.google.com/store/apps/details?id=com.zhike.weau)) ([iOS](https://apps.apple.com/app/id6466239457))
 * Weber Protect ([Android](https://play.google.com/store/apps/details?id=com.weber.protect)) ([iOS](https://apps.apple.com/app/id6444956122))
 * WEG Home ([Android](https://play.google.com/store/apps/details?id=com.and.v00)) ([iOS](https://apps.apple.com/app/id1079830355))
 * Westgate Smart ([Android](https://play.google.com/store/apps/details?id=com.westgatsmart.app)) ([iOS](https://apps.apple.com/app/id1533516503))
