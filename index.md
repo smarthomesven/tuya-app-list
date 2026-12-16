@@ -139,6 +139,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * CleverLife Home ([Android](https://play.google.com/store/apps/details?id=com.cleverlifehome.app)) ([iOS](https://apps.apple.com/app/id1660943888))
 * Cloude ([iOS](https://apps.apple.com/app/id1552664787))
 * CL Small Devices ([Android](https://play.google.com/store/apps/details?id=com.con.sec)) ([iOS](https://apps.apple.com/app/id1613312684))
+* CL SmartHome ([Android](https://play.google.com/store/apps/details?id=com.cl.lock)) ([iOS](https://apps.apple.com/app/id6758817354))
 * Click Smart + ([Android](https://play.google.com/store/apps/details?id=com.clicksmart.plus)) ([iOS](https://apps.apple.com/app/id1530163827))
 * CloudyBay ([Android](https://play.google.com/store/apps/details?id=com.cbl.lighting)) ([iOS](https://apps.apple.com/app/id1562685535))
 * Co-botic ([Android](https://play.google.com/store/apps/details?id=com.ivac.cobotic)) ([iOS](https://apps.apple.com/app/id1549639922))
