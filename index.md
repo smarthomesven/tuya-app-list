@@ -385,6 +385,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * i-Home ([Android](https://play.google.com/store/apps/details?id=com.ealinkapp)) ([iOS](https://apps.apple.com/app/id1585964195))
 * iLintek Home ([iOS](https://apps.apple.com/app/id1435432534))
 * Illumismart ([iOS](https://apps.apple.com/app/id1459106470))
+* illus ([Android](https://play.google.com/store/apps/details?id=com.illus.app)) ([iOS](https://apps.apple.com/app/id1609006933))
 * Indurama Living ([Android](https://play.google.com/store/apps/details?id=com.indurama.smart)) ([iOS](https://apps.apple.com/app/id1555720231))
 * IN HOME SMART ([Android](https://play.google.com/store/apps/details?id=com.inhomeapp.smartiot)) ([iOS](https://apps.apple.com/app/id6478166848))
 * Inmotika Hogar Inteligente/Inmotika Smart Home ([Android](https://play.google.com/store/apps/details?id=com.inmotika.smartlife)) ([iOS](https://apps.apple.com/app/id6743673203))
