@@ -457,6 +457,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Lamptime Smart ([Android](https://play.google.com/store/apps/details?id=com.lamptime.smartlighting)) ([iOS](https://apps.apple.com/app/id1660220884))
 * Laresmart ([Android](https://play.google.com/store/apps/details?id=com.laresmart.clean)) ([iOS](https://apps.apple.com/app/id1585117977))
 * Laser SmartHome ([Android](https://play.google.com/store/apps/details?id=com.laser.smarthome)) ([iOS](https://apps.apple.com/app/id1515216160))
+* LaView ([Android](https://play.google.com/store/apps/details?id=com.laview.smart)) ([iOS](https://apps.apple.com/app/id1492821250))
 * LAVO Smart/樂沃智慧 ([Android](https://play.google.com/store/apps/details?id=com.lavosmart)) ([iOS](https://apps.apple.com/app/id1478213994))
 * LEAP CARE
 * LEAPTECH ([Android](https://play.google.com/store/apps/details?id=com.leap.quantum.smart)) ([iOS](https://apps.apple.com/app/id1637407106))
