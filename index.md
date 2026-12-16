@@ -475,6 +475,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Marmitek Smart me ([Android](https://play.google.com/store/apps/details?id=com.marmitek.smartme)) ([iOS](https://apps.apple.com/app/id1478119966))
 * Maxell Smart ([iOS](https://apps.apple.com/app/id1564615072))
 * Maxim Smart ([Android](https://play.google.com/store/apps/details?id=com.maximsmart)) ([iOS](https://apps.apple.com/app/id1523958620))
+* MaxLiving ([Android](https://play.google.com/store/apps/details?id=com.maxliving.maxlite)) ([iOS](https://apps.apple.com/app/id1522671089))
 * mayer home ([Android](https://play.google.com/store/apps/details?id=mayer.sg)) ([iOS](https://apps.apple.com/app/id6743083444))
 * Maytoni Smart ([Android](https://play.google.com/store/apps/details?id=maytoni.smart)) ([iOS](https://apps.apple.com/app/id1588069443))
 * MEDION Life+ ([Android](https://play.google.com/store/apps/details?id=com.medion.medionlifeplus)) ([iOS](https://apps.apple.com/nl/app/id1325118825))
