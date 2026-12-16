@@ -69,6 +69,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * AvatarControls ([Android](https://play.google.com/store/apps/details?id=com.avatarsmart.home)) ([iOS](https://apps.apple.com/app/id1481393540))
 * AVATTO ([Android](https://play.google.com/store/apps/details?id=com.avatto.smart)) ([iOS](https://apps.apple.com/app/id6550894515))
 * Avidsen Home ([Android](https://play.google.com/store/apps/details?id=com.avidsen.smart)) ([iOS](https://apps.apple.com/app/id1479919843))
+* AWTEK Smart Home ([Android](https://play.google.com/store/apps/details?id=com.dnake.smartlife.hongsheng)) ([iOS](https://apps.apple.com/app/id6738626135))
 * Axgon ([Android](https://play.google.com/store/apps/details?id=com.axgon.android)) ([iOS](https://apps.apple.com/app/id6476111466))
 * AX Home ([Android](https://play.google.com/store/apps/details?id=de.axdia.axhome)) ([iOS](https://apps.apple.com/app/id6499128017))
 * Axiom Smart ([Android](https://play.google.com/store/apps/details?id=ge.axiom.smart_25)) ([iOS](https://apps.apple.com/app/id6752942859))
