@@ -4,6 +4,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 
 * 18 degrees ([Android](https://play.google.com/store/apps/details?id=com.eighteendegreesapp.smart)) ([iOS](https://apps.apple.com/app/id1492390362))
 * 22°C Gardenkeeper ([iOS](https://apps.apple.com/app/id1668542292))
+* 2net Smart ([Android](https://play.google.com/store/apps/details?id=tonet.smart)) ([iOS](https://apps.apple.com/app/id1552196801))
 * 3E Smart ([Android](https://play.google.com/store/apps/details?id=com.danei343434.smart3e2)) ([iOS](https://apps.apple.com/app/id6670271783))
 * A2 Smart Living ([Android](https://play.google.com/store/apps/details?id=com.a2.smartlivings)) ([iOS](https://apps.apple.com/app/id6738913408))
 * A2O ([Android](https://play.google.com/store/apps/details?id=com.a20.aqps)) ([iOS](https://apps.apple.com/app/id6443875849))
