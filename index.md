@@ -416,6 +416,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * iThinkSmart ([Android](https://play.google.com/store/apps/details?id=com.ithink.smart)) ([iOS](https://apps.apple.com/app/id1630886288))
 * IT Smart ([Android](https://play.google.com/store/apps/details?id=com.ses.itsmart)) ([iOS](https://apps.apple.com/app/id1547972142))
 * iwachi ([Android](https://play.google.com/store/apps/details?id=com.iwachi.smart)) ([iOS](https://apps.apple.com/app/id1618002631))
+* iWorld ([Android](https://play.google.com/store/apps/details?id=com.goldmedalindia.iot)) ([iOS](https://apps.apple.com/app/id1444737270))
 * Izy Smart ([Android](https://play.google.com/store/apps/details?id=br.com.intelbras.smart)) ([iOS](https://apps.apple.com/app/id1482385419))
 * Jadrimex ([Android](https://play.google.com/store/apps/details?id=com.jadrimex)) ([iOS](https://apps.apple.com/app/id6738417576))
 * jafanda ([Android](https://play.google.com/store/apps/details?id=com.jafanda.airpurifier)) ([iOS](https://apps.apple.com/app/id6446755804))
