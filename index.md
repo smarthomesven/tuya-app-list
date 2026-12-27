@@ -629,6 +629,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * PRIME Wire ([Android](https://play.google.com/store/apps/details?id=com.prime.on)) ([iOS](https://apps.apple.com/app/id1361292944))
 * Princess Home ([Android](https://play.google.com/store/apps/details?id=com.princess.home)) ([iOS](https://apps.apple.com/app/id1631159900))
 * Pro Breeze ([Android](https://play.google.com/store/apps/details?id=com.oneretailgroup.probreeze)) ([iOS](https://apps.apple.com/app/id6742438921))
+* PrmWarm ([Android](https://play.google.com/store/apps/details?id=com.protouch.smartt)) ([iOS](https://apps.apple.com/app/id1445396744))
 * puripot ([Android](https://play.google.com/store/apps/details?id=com.dadammicro.puripot)) ([iOS](https://apps.apple.com/app/id1489684769))
 * QBELL Connect ([Android](https://play.google.com/store/apps/details?id=com.qbell.au)) ([iOS](https://apps.apple.com/app/id6504785606))
 * Qilive Smart ([Android](https://play.google.com/store/apps/details?id=com.qilive.smart)) ([iOS](https://apps.apple.com/nl/app/id1496925931))
