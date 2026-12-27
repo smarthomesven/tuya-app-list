@@ -157,6 +157,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * CONOW ECO ([Android](https://play.google.com/store/apps/details?id=com.energy.ofstar)) ([iOS](https://apps.apple.com/app/id6456945449))
 * CONOW EMS ([Android](https://play.google.com/store/apps/details?id=com.energyems.ofstar)) ([iOS](https://apps.apple.com/app/id6460727360))
 * Construlita Connect ([Android](https://play.google.com/store/apps/details?id=com.construlita.connect)) ([iOS](https://apps.apple.com/app/id1629812848))
+* ControlHub ([Android](https://play.google.com/store/apps/details?id=controlhub.sie)) ([iOS](https://apps.apple.com/app/id6504735554))
 * Cooing Home/쿠잉 홈 ([Android](https://play.google.com/store/apps/details?id=cooing.android.com)) ([iOS](https://apps.apple.com/app/id6502748947))
 * Cookmix ([Android](https://play.google.com/store/apps/details?id=com.cofar.smartv2)) ([iOS](https://apps.apple.com/app/id6743223406))
 * Cooper&Hunter Smart ([Android](https://play.google.com/store/apps/details?id=com.tlyzn.smarthome)) ([iOS](https://apps.apple.com/app/id1541968951))
