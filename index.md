@@ -622,6 +622,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * PowerStation Manager/Power Station Manager ([Android](https://play.google.com/store/apps/details?id=dj.dps.app)) ([iOS](https://apps.apple.com/app/id6478524243))
 * Power world ([Android](https://play.google.com/store/apps/details?id=com.zhike.powerworld)) ([iOS](https://apps.apple.com/app/id6657960539))
 * PPsmart ([Android](https://play.google.com/store/apps/details?id=com.ppsmart)) ([iOS](https://apps.apple.com/app/id6474231116))
+* Precision Lighting/Precision Lighting®️ ([Android](https://play.google.com/store/apps/details?id=com.precisionlightingcom.precisionlightin)) ([iOS](https://apps.apple.com/app/id6756696339))
 * Premier Smart ([Android](https://play.google.com/store/apps/details?id=com.premier.smart)) ([iOS](https://apps.apple.com/app/id1470040042))
 * Primebras Home ([Android](https://play.google.com/store/apps/details?id=com.primebras.smart)) ([iOS](https://apps.apple.com/app/id1581811190))
 * PRIMERO Smart Home ([Android](https://play.google.com/store/apps/details?id=com.primerosmarthome.smart)) ([iOS](https://apps.apple.com/app/id6670237898))
