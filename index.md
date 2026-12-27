@@ -390,6 +390,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * iDim ([Android](https://play.google.com/store/apps/details?id=com.odtsz.iot)) ([iOS](https://apps.apple.com/app/id6738907345))
 * iDispenser ([Android](https://play.google.com/store/apps/details?id=com.dispenser)) ([iOS](https://apps.apple.com/app/id1631098328))
 * iFEEL Safe+Smart ([Android](https://play.google.com/store/apps/details?id=com.ifeelsystems.safesmart)) ([iOS](https://apps.apple.com/app/id1583545003))
+* Iglu SmartHome ([Android](https://play.google.com/store/apps/details?id=www.iglutech.eu)) ([iOS](https://apps.apple.com/app/id6754834853))
 * iHITEK ([Android](https://play.google.com/store/apps/details?id=com.hitekhome.smart)) ([iOS](https://apps.apple.com/app/id1478076240))
 * i-Home ([Android](https://play.google.com/store/apps/details?id=com.ealinkapp)) ([iOS](https://apps.apple.com/app/id1585964195))
 * iLintek Home ([iOS](https://apps.apple.com/app/id1435432534))
