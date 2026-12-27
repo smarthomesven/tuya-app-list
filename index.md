@@ -468,6 +468,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Lefast Home ([iOS](https://apps.apple.com/app/id1574439616))
 * Lemon23 ([Android](https://play.google.com/store/apps/details?id=com.xigao.technology)) ([iOS](https://apps.apple.com/app/id6503042998))
 * Lepro LampUX ([Android](https://play.google.com/store/apps/details?id=com.lampux.ledbrighter)) ([iOS](https://apps.apple.com/app/id1450361878))
+* LETCARE ([Android](https://play.google.com/store/apps/details?id=com.loxevo.letcare)) ([iOS](https://apps.apple.com/app/id1671707950))
 * Letsmart ([Android](https://play.google.com/store/apps/details?id=com.fogatti.android.letsmart)) ([iOS](https://apps.apple.com/app/id6743710664))
 * Lidl Home ([Android](https://play.google.com/store/apps/details?id=com.lidlhome.smart)) ([iOS](https://apps.apple.com/nl/app/lidl-home/id1504839856))
 * LIFETAIL ([Android](https://play.google.com/store/apps/details?id=com.petsuper)) ([iOS](https://apps.apple.com/app/id1631321774))
