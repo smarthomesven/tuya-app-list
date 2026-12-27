@@ -901,6 +901,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * ZEMISMART ([Android](https://play.google.com/store/apps/details?id=com.smarthome.life.zemismart)) ([iOS](https://apps.apple.com/app/id6670541613))
 * ZERO Home ([Android](https://play.google.com/store/apps/details?id=com.zerohome.smart)) ([iOS](https://apps.apple.com/app/id6778279763))
 * Zev Home/Zevpoint Home ([Android](https://play.google.com/store/apps/details?id=com.zevpoint.home)) ([iOS](https://apps.apple.com/app/id6624302102))
+* Zinnia Home ([Android](https://play.google.com/store/apps/details?id=com.zinnia.home)) ([iOS](https://apps.apple.com/app/id1626202009))
 * Zizoika Smart
 * ZSmart ([Android](https://play.google.com/store/apps/details?id=com.zkteco.zsmart)) ([iOS](https://apps.apple.com/app/id1484043889))
 * zhuiguangmotor/追光电摩 ([iOS](https://apps.apple.com/app/id6742768967))
