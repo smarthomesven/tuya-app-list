@@ -885,6 +885,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * ZACO Smart ([Android](https://play.google.com/store/apps/details?id=eu.zaco.clean)) ([iOS](https://apps.apple.com/app/id6447084514))
 * Zafferano Lighting ([Android](https://play.google.com/store/apps/details?id=com.zafferanoitalia.gptecnologieapp)) ([iOS](https://apps.apple.com/app/id6447494355))
 * ZEB Home ([Android](https://play.google.com/store/apps/details?id=com.zebhome.smart)) ([iOS](https://apps.apple.com/app/id1504439573))
+* Z-EDGE Smart Home ([Android](https://play.google.com/store/apps/details?id=com.zedge.home)) ([iOS](https://apps.apple.com/app/id6444546263))
 * Zeego Smart ([Android](https://play.google.com/store/apps/details?id=com.zeego.zhiyi)) ([iOS](https://apps.apple.com/app/id1641056100))
 * ZEMISMART ([Android](https://play.google.com/store/apps/details?id=com.smarthome.life.zemismart)) ([iOS](https://apps.apple.com/app/id6670541613))
 * ZERO Home ([Android](https://play.google.com/store/apps/details?id=com.zerohome.smart)) ([iOS](https://apps.apple.com/app/id6778279763))
