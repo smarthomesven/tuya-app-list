@@ -872,6 +872,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Wynbee - Smart Home ([iOS](https://apps.apple.com/app/id1493909358))
 * Xaralyn Smart ([iOS](https://apps.apple.com/app/id1523703314))
 * Xelpon Smart ([Android](https://play.google.com/store/apps/details?id=xelpon.smart)) ([iOS](https://apps.apple.com/app/id1624506065))
+* Xenon Smart ([Android](https://play.google.com/store/apps/details?id=com.xenonsmart.xenonsmartapp)) ([iOS](https://apps.apple.com/app/id1643737476))
 * XLevel ([Android](https://play.google.com/store/apps/details?id=com.xlevel)) ([iOS](https://apps.apple.com/app/id6474339207))
 * XMcosy/XMcosy+ ([Android](https://apps.apple.com/us/app/xmcosy/id1546599909)) ([iOS](https://apps.apple.com/app/id1546599909))
 * Xodo Smart ([Android](https://play.google.com/store/apps/details?id=com.contixo.smart)) ([iOS](https://apps.apple.com/app/id1468630689))
