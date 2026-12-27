@@ -671,6 +671,7 @@ This list contains all known Tuya-based apps. If you know any more, please menti
 * Sanben Smart ([iOS](https://apps.apple.com/app/id1671490033))
 * Sanse Smart ([Android](https://play.google.com/store/apps/details?id=com.sanse.smart)) ([iOS](https://apps.apple.com/app/id1550268348))
 * SANSUI SMART ([iOS](https://apps.apple.com/app/id1483586856))
+* SA Smart World ([Android](https://play.google.com/store/apps/details?id=sasmart.vn.v1)) ([iOS](https://apps.apple.com/app/id6478190729))
 * Savvi Security ([Android](https://play.google.com/store/apps/details?id=com.savvi.security)) ([iOS](https://apps.apple.com/app/id1550427655))
 * SEA HI/Han River ([Android](https://play.google.com/store/apps/details?id=asmart.ad)) ([iOS](https://apps.apple.com/app/id6466364680))
 * Securaki ([Android](https://play.google.com/store/apps/details?id=com.securaco.securaki)) ([iOS](https://apps.apple.com/app/id6469634552))
